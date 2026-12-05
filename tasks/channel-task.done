@@ -1,0 +1,11 @@
+Task: channel plan. Status: COMPLETE
+Completed by: Channel Strategist
+Date: 2026-12-04
+Output: deliverables/channel-plan.md
+
+Contents: team/owner workload, cadence for each channel (Instagram, TikTok, email, campus ambassadors),
+a 14-day schedule (content, repurposing, owner, CTA, hypothesis, success signal), three A/B hypotheses (H1-H3)
+with decision rules, measurement tiers (awareness / consideration / intent; views are not treated as proof of demand),
+a repurposing map, and guardrails for claims, accessibility and consent.
+Inputs used: inputs/client-brief.md, agents/channel-strategist.md, tasks/channel-task.md,
+deliverables/research.md, deliverables/persona.md, deliverables/copy-kit.md
